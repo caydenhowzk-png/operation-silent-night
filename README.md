@@ -1,1 +1,0 @@
-# operation-silent-night
